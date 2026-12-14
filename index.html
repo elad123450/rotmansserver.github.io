@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>rotmans – שרת מיינקראפט קהילתי</title>
+  <meta name="description" content="rotmans – שרת מיינקראפט לקהילה שאוהבת לבנות, לחקור ולשחק ביחד.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav" id="top">
+  <div class="container nav__inner">
+    <a href="#top" class="logo"><span class="logo__mark">R</span><span>rotmans</span></a>
+    <nav class="nav__links" id="menu" aria-label="ניווט ראשי">
+      <a href="#top" class="active">בית</a>
+      <a href="#servers">השרתים והאירועים</a>
+      <a href="#how">איך מצטרפים</a>
+      <a href="#discord">דיסקורד</a>
+    </nav>
+    <a href="#how" class="btn btn--red nav__cta">איך מצטרפים? ←</a>
+    <button class="burger" id="burger" aria-label="תפריט" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero__bg"></div>
+    <div class="container hero__content">
+      <p class="tag">ההרפתקה הבאה שלכם מתחילה כאן</p>
+      <h1>העולם שלכם.<br>החוקים שלכם.</h1>
+      <p class="lead">ברוכים הבאים ל־rotmans, שרת מיינקראפט לקהילה שאוהבת לבנות, לחקור ולשחק ביחד.</p>
+      <div class="hero__actions">
+        <a href="#how" class="btn btn--blue">הצטרפו להרפתקה ←</a>
+        <a href="#servers" class="btn btn--light">גלו את השרת</a>
+      </div>
+      <p class="hero__meta">שרת קהילתי · חוויית שרת · אירועי בלייב</p>
+    </div>
+  </section>
+
+  <!-- Info bar -->
+  <section class="info">
+    <div class="container info__grid">
+      <div><span class="label">כתובת השרת</span><strong class="ip" data-copy="play.rotmans.example" title="לחצו להעתקה">play.rotmans.example</strong></div>
+      <div><span class="label">פלטפורמה</span><strong>Minecraft</strong></div>
+      <div><span class="label">המנוע שלנו</span><strong>קהילה לפני הכול</strong></div>
+      <div><span class="label">מוכנים להיכנס?</span><strong class="muted">הצטרפו כשנוח לכם</strong></div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about section">
+    <div class="container about__grid">
+      <div class="about__text">
+        <span class="kicker">עוד על rotmans</span>
+        <h2>מקום להרגיש בו בבית</h2>
+        <p>העולמות הכי טובים נבנים ביחד. ב־rotmans כל שחקן מביא את הסיפור שלו, וכל הרפתקה מתחילה בביתו.</p>
+        <ul class="steps">
+          <li><span class="num">01</span><div><h3>קהילה טובה</h3><p>מקום לשחק, לחכות וליצור ביחד.</p></div></li>
+          <li><span class="num">02</span><div><h3>בונים ביחד</h3><p>כל הרפתקה מתחילה בחבר אחד.</p></div></li>
+          <li><span class="num">03</span><div><h3>הרפתקה בכל כניסה</h3><p>תמיד יש עוד מה לגלות.</p></div></li>
+        </ul>
+      </div>
+      <figure class="media media--camp" role="img" aria-label="שחקנים סביב מדורה"></figure>
+    </div>
+  </section>
+
+  <!-- Servers -->
+  <section class="section" id="servers">
+    <div class="container">
+      <div class="head">
+        <h2>ההרפתקה שלכם ב־rotmans</h2>
+        <span class="kicker">השרתים והאירועים</span>
+      </div>
+      <p class="sub">עולם השרתים אחד, ואירועים בזמן לייב.</p>
+      <div class="cards">
+        <article class="card">
+          <div class="card__img media--village"></div>
+          <div class="card__body">
+            <div class="card__top"><span class="kicker">SURVIVAL</span><span class="idx">01</span></div>
+            <h3>שורדים ביחד</h3>
+            <p>אוספים משאבים, בונים בית ויוצאים לגלות מה מסתתר מעבר לאופק.</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card__img media--castle"></div>
+          <div class="card__body">
+            <div class="card__top"><span class="kicker">LIVE EVENTS</span><span class="idx">02</span></div>
+            <h3>נפגשים באירועים בלייב</h3>
+            <p>כשהשרת נפגש בשרת באירועים משותפים עם הקהילה.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- How to join -->
+  <section class="section section--alt" id="how">
+    <div class="container">
+      <span class="kicker">הצעדים הראשונים</span>
+      <h2>איך מתחילים?</h2>
+      <ol class="how">
+        <li><span class="num">01</span><div><h3>פותחים את Minecraft</h3><p>Java Edition, כניסה לרשימת השרתים.</p></div></li>
+        <li><span class="num">02</span><div><h3>מוסיפים את השרת</h3><p>לוחצים על "הוסף שרת" ומדביקים את הכתובת.</p></div></li>
+        <li><span class="num">03</span><div><h3>נכנסים ומשחקים</h3><p>מתחברים, מציגים את עצמכם ומצטרפים לקהילה.</p></div></li>
+      </ol>
+      <div class="ipbox">
+        <div><span class="label">כתובת השרת</span><strong>play.rotmans.example</strong></div>
+        <button class="btn btn--blue" id="copyBtn" data-copy="play.rotmans.example">העתקת כתובת</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" id="discord">
+    <div class="container">
+      <div class="cta">
+        <span class="kicker kicker--inv">העולם מחכה לכם</span>
+        <h2>מוכנים להתחיל לבנות?</h2>
+        <p>קחו את החברים, היכנסו לשרת והתחילו סיפור חדש.</p>
+        <div class="cta__actions">
+          <a href="#" class="btn btn--dark">הצטרפו לקהילה</a>
+          <a href="#how" class="btn btn--pale">play.rotmans.example</a>
+        </div>
+        <small>הכתובת תוצג כאן ברגע שהשרת יהיה פתוח.</small>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <a href="#top" class="logo"><span class="logo__mark">R</span><span>rotmans</span></a>
+    <nav class="footer__links" aria-label="תפריט תחתון">
+      <a href="#servers">השרתים והאירועים</a>
+      <a href="#how">איך מצטרפים</a>
+      <a href="#discord">דיסקורד</a>
+    </nav>
+    <small>Minecraft הוא סימן מסחרי של Mojang · אתר קהילתי לא רשמי</small>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite">הכתובת הועתקה</div>
+<script src="script.js"></script>
+</body>
+</html>
